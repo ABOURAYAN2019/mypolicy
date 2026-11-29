@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Politique de Confidentialité - Notes Bac Maroc</title>
+    <title>Politique de Confidentialité & Mentions Légales - حساب معدل الباك بالمغرب</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -14,30 +14,53 @@
             padding: 20px;
         }
         .container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             background: #ffffff;
             padding: 30px;
             border-radius: 16px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.06);
         }
-        h1, h2 {
+        h1, h2, h3 {
             color: #1565C0;
         }
         .disclaimer-box {
             background-color: #FFF3E0;
             border-left: 5px solid #E65100;
-            padding: 16px;
+            padding: 16px 20px;
             border-radius: 8px;
             margin-bottom: 25px;
+        }
+        .disclaimer-title {
+            color: #B71C1C;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 8px;
         }
         .privacy-box {
             background-color: #E8F5E9;
             border-left: 5px solid #2E7D32;
-            padding: 14px;
+            padding: 14px 20px;
             border-radius: 8px;
             margin-bottom: 25px;
             color: #1B5E20;
+        }
+        .rtl-section {
+            direction: rtl;
+            text-align: right;
+            border-top: 2px dashed #CFD8DC;
+            margin-top: 30px;
+            padding-top: 25px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .rtl-section ul {
+            padding-right: 20px;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 8px;
         }
         a {
             color: #1565C0;
@@ -59,53 +82,77 @@
 </head>
 <body>
     <div class="container">
-        <h1>Politique de Confidentialité / Privacy Policy</h1>
+        <h1>Politique de Confidentialité & Spécifications Légales</h1>
         <p><strong>Application :</strong> حساب معدل الباك بالمغرب (Notes Bac Maroc)</p>
-        <p><strong>Package Name :</strong> com.manotedebacafr.abc.app</p>
+        <p><strong>Identifiant d'application (Package Name) :</strong> com.manotedebacafr.abc.app</p>
         <p><strong>Dernière mise à jour :</strong> 29 novembre 2026</p>
 
+        <!-- CLAUSE OFFICIELLE DE NON-AFFILIATION GOUVERNEMENTALE -->
         <div class="disclaimer-box">
-            <strong>CLAUSE DE NON-AFFILIATION GOUVERNEMENTALE (GOVERNMENT DISCLAIMER) :</strong>
-            <p>Cette application est un simulateur de calcul éducatif privé et indépendant. <strong>Elle NE REPRÉSENTE AUCUNE ENTITÉ GOUVERNEMENTALE</strong>, ni le Ministère de l'Éducation Nationale du Maroc, ni aucune autorité publique (This app does NOT represent any government entity). Toutes les données de calcul et coefficients sont basés sur les cadres de référence publics officiels accessibles sur <a href="https://www.men.gov.ma" target="_blank" rel="noopener noreferrer">https://www.men.gov.ma</a> et <a href="https://cnee.men.gov.ma" target="_blank" rel="noopener noreferrer">https://cnee.men.gov.ma</a>.</p>
+            <div class="disclaimer-title">⚠️ CLAUSE DE NON-RESPONSABILITÉ ET DE NON-AFFILIATION GOUVERNEMENTALE (GOVERNMENT DISCLAIMER) :</div>
+            <p>Cette application (« <strong>حساب معدل الباك بالمغرب</strong> » / Calculateur Note Bac Maroc) est un outil éducatif privé et totalement indépendant développé par un développeur indépendant.</p>
+            <p><strong>ELLE NE REPRÉSENTE AUCUNE ENTITÉ GOUVERNEMENTALE</strong>, ni le Ministère de l'Éducation Nationale, du Préscolaire et des Sports du Maroc, ni aucun organisme officiel public marocain (<strong>This app does NOT represent any government entity</strong>). Toutes les informations, coefficients et formules de calcul utilisés sont issus de documents publics et de cadres de référence officiels librement accessibles aux citoyens sur les portails publics marocains énumérés ci-dessous.</p>
         </div>
 
         <div class="privacy-box">
-            <strong>DONNÉES LOCALES À 100% (AUCUNE COLLECTE DE DONNÉES PERSONNELLES) :</strong>
-            <p>Cette application ne requiert aucune création de compte, aucun identifiant, aucun mot de passe ni aucune authentification. Toutes les notes saisies et tous les calculs de moyennes sont stockés exclusivement en local sur la mémoire interne de votre appareil (SharedPreferences) et ne sont jamais transmis à un serveur externe.</p>
+            <strong>🔒 FONCTIONNEMENT 100% LOCAL (ZÉRO DONNÉE COLLECTÉE) :</strong>
+            <p>Cette application respecte rigoureusement votre vie privée. Elle ne nécessite aucune connexion internet pour fonctionner, aucune inscription, aucun identifiant, mot de passe ni création de compte. Toutes les notes saisies et tous les calculs de moyennes sont traités et stockés exclusivement en local sur votre appareil (SharedPreferences) et ne sont jamais transmis à des serveurs tiers.</p>
         </div>
 
-        <h2>1. Traitement des données et Absence de compte</h2>
-        <p>L'application est conçue pour fonctionner de manière autonome sans backend propriétaire :</p>
+        <h2>1. Absence de Collecte de Données Personnelles</h2>
+        <p>L'application n'accède à aucune donnée personnelle identifiable :</p>
         <ul>
-            <li>Aucune inscription ou connexion requise.</li>
-            <li>Aucun nom, prénom, numéro de téléphone, email ou identifiant scolaire n'est demandé ni collecté.</li>
-            <li>L'utilisateur peut effacer à tout moment l'ensemble de son historique de calcul local directement depuis l'application via le bouton « إفراغ السجل » ou « مسح جميع البيانات المحلية ».</li>
+            <li>Aucun nom, prénom, email, numéro de téléphone ni identifiant d'élève (CNE / MASSAR) n'est demandé ni conservé.</li>
+            <li>Aucune synchronisation dans le cloud n'est effectuée.</li>
+            <li>L'utilisateur dispose d'un contrôle total et peut effacer l'intégralité de ses notes et calculs locaux à tout moment via l'option dédiée « مسح جميع البيانات المحلية » ou « إفراغ السجل ».</li>
         </ul>
 
-        <h2>2. Publicité et Google AdMob (Google Advertising ID)</h2>
-        <p>L'application utilise le service publicitaire Google AdMob pour afficher des bannières publicitaires afin de soutenir le développement gratuit de l'application. Dans ce cadre :</p>
+        <h2>2. Publicité et Respect des Règles Google AdMob</h2>
+        <p>L'application est mise à disposition gratuitement et est financée par des bannières publicitaires fournies par Google AdMob conformément aux politiques de Google Play :</p>
         <ul>
-            <li>Google AdMob peut utiliser l'identifiant publicitaire Android (Google Advertising ID - AAID) ainsi que des données techniques anonymisées relatives à l'appareil pour diffuser des annonces conformément aux règles de Google.</li>
-            <li>Pour en savoir plus sur la gestion des données par Google, veuillez consulter les Règles de confidentialité de Google : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.</li>
+            <li>Google AdMob peut utiliser l'identifiant publicitaire Android (Google Advertising ID - AAID) ainsi que des métadonnées système non nominatives pour la diffusion d'annonces adaptées.</li>
+            <li>Pour plus de détails sur le traitement des données par Google, veuillez consulter la politique de Google : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.</li>
         </ul>
 
-        <h2>3. Permissions Android utilisées</h2>
+        <h2>3. Liste Exhaustive des Sources Officielles Utilisées</h2>
+        <p>Pour assurer une parfaite transparence, l'application se base exclusivement sur les sources publiques et officielles suivantes :</p>
         <ul>
-            <li><strong>INTERNET :</strong> Nécessaire exclusivement pour le chargement des bannières publicitaires et pour l'ouverture des liens officiels externes dans le navigateur de l'utilisateur.</li>
-            <li><strong>ACCESS_NETWORK_STATE :</strong> Permet de vérifier la disponibilité de la connexion pour optimiser le chargement des bannières publicitaires.</li>
-            <li><strong>AD_ID (Google Mobile Ads) :</strong> Déclaré conformément aux exigences Google Play pour la diffusion publicitaire AdMob.</li>
+            <li><strong>Ministère de l'Éducation Nationale, du Préscolaire et des Sports (Maroc) :</strong><br>
+                <a href="https://www.men.gov.ma" target="_blank" rel="noopener noreferrer">https://www.men.gov.ma</a></li>
+            <li><strong>Portail pédagogique officiel TelmidTICE :</strong><br>
+                <a href="https://telmidtice.men.gov.ma" target="_blank" rel="noopener noreferrer">https://telmidtice.men.gov.ma</a></li>
+            <li><strong>Portail de transparence des sources de l'application :</strong><br>
+                <a href="https://abourayan2019.github.io/mypolicy/sources_bac.html" target="_blank" rel="noopener noreferrer">https://abourayan2019.github.io/mypolicy/sources_bac.html</a></li>
         </ul>
 
-        <h2>4. Sources Publiques Utilisées</h2>
-        <p>Un portail public détaillé répertoriant toutes les sources officielles est accessible à l'adresse :<br>
-        <a href="sources_bac.html" target="_blank">Portail de Transparence des Sources (sources_bac.html)</a></p>
+        <!-- VERSION ARABE COMPLÈTE -->
+        <div class="rtl-section">
+            <h2>سياسة الخصوصية والمحددات القانونية الرسمية</h2>
+            <div class="disclaimer-box" style="border-right: 5px solid #E65100; border-left: none;">
+                <div class="disclaimer-title">⚠️ إخلاء مسؤولية حكومية رسمي (GOVERNMENT DISCLAIMER) :</div>
+                <p>هذا التطبيق (« <strong>حساب معدل الباك بالمغرب</strong> ») هو أداة تعليمية وحسابية خاصة ومستقلة تماماً.</p>
+                <p><strong>هذا التطبيق لا يمثل أي جهة حكومية أو رسمية، ولا يتبع لوزارة التربية الوطنية والتعليم الأولي والرياضة بالمملكة المغربية</strong> (<strong>This app does NOT represent any government entity</strong>). جميع المعاملات، وتوزيع نسب المواد، والصيغ الحسابية معتمدة حصرياً بناءً على الأطر المرجعية والمذكرات الوزارية العامة والمتاحة للعموم على البوابات الرسمية للدولة المغربية المدرجة أدناه.</p>
+            </div>
 
-        <h2>5. Contact</h2>
-        <p>Pour toute question relative à cette politique de confidentialité ou à l'application, vous pouvez contacter le support par email :<br>
-        <strong>Email de contact :</strong> <a href="mailto:abourayan2019@gmail.com">abourayan2019@gmail.com</a></p>
+            <div class="privacy-box" style="border-right: 5px solid #2E7D32; border-left: none;">
+                <strong>🔒 حماية الخصوصية وعمل محلي 100% :</strong>
+                <p>التطبيق يعمل بدون إنترنت ولا يتطلب إنشاء أي حساب أو تسجيل دخول. تُعالج النقط والمعدلات وتُحفظ محلياً على ذاكرة الهاتف فقط، ولا يتم إرسال أي معلومة إلى أي خادم خارجي.</p>
+            </div>
+
+            <h3>المصادر الحكومية العامة المعتمدة :</h3>
+            <ul>
+                <li><strong>وزارة التربية الوطنية والتعليم الأولي والرياضة (المملكة المغربية) :</strong><br>
+                    <a href="https://www.men.gov.ma" target="_blank" rel="noopener noreferrer">https://www.men.gov.ma</a></li>
+                <li><strong>بوابة التعليم الرسمية TelmidTICE :</strong><br>
+                    <a href="https://telmidtice.men.gov.ma" target="_blank" rel="noopener noreferrer">https://telmidtice.men.gov.ma</a></li>
+                <li><strong>بوابة الشفافية للمصادر :</strong><br>
+                    <a href="https://abourayan2019.github.io/mypolicy/sources_bac.html" target="_blank" rel="noopener noreferrer">https://abourayan2019.github.io/mypolicy/sources_bac.html</a></li>
+            </ul>
+        </div>
 
         <div class="footer">
-            <p>© 2026 حساب معدل الباك بالمغرب - Outil éducatif indépendant.</p>
+            <p>© 2026 حساب معدل الباك بالمغرب - أداة تعليمية مستقلة للمترشحين المتمدرسين والأحرار.</p>
+            <p>للتواصل والدعم الفني : <a href="mailto:abourayan2019@gmail.com">abourayan2019@gmail.com</a></p>
         </div>
     </div>
 </body>
